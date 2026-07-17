@@ -1,6 +1,6 @@
 # Build arguments with defaults matching the current (newer) version
-ARG UBUNTU_VERSION=25.10
-ARG MYTHBUNTU_VERSION=35
+ARG UBUNTU_VERSION=26.04
+ARG MYTHBUNTU_VERSION=36
 
 FROM ubuntu:${UBUNTU_VERSION}
 

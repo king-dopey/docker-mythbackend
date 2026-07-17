@@ -1,4 +1,4 @@
-ARG MYTHBUNTU_VERSION=mythbuntu-25.10-35
+ARG MYTHBUNTU_VERSION=mythbuntu-26.04-36
 FROM dheaps/mythbackend:${MYTHBUNTU_VERSION}
 
 # Expose ports

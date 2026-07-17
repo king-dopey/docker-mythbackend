@@ -1,4 +1,4 @@
-FROM dheaps/mythbackend:mythbuntu
+FROM dheaps/mythbackend:mythbuntu-26.04-36
 
 # Add files
 COPY files /root/

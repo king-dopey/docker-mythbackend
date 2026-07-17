@@ -6,7 +6,7 @@ Docker image to run a MythTV backend. It also includes MythWeb, database backups
 * The mythdatabase branch/tag should be run side-by-side with master/latest branch/tag. It will run the cron job to check and backup your MythTV database.
 * The mythweb branch/tag starts an Apache service, to host MythWeb, on port 80.
 * The setup branch/tag is intended to run mythtv-setup over VNC. This should be run instead of the master/latest branch/tag, during setup only.
-* The current version is 35, running on Ubuntu 25.10
+* The current version is 36, running on Ubuntu 26.04
 * Older MythTV versions are available, running older versions of Ubuntu. Each older version is tagged as it's version number.
 * MythWeb and MythTV-Setup are depricated and replaced with the new web application
 * The mythbuntu team kept these older packages for Ubuntu 24.10, you can use them if running the backend-24.04-35 tag

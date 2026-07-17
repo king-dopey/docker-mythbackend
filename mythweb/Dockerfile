@@ -1,4 +1,4 @@
-FROM dheaps/mythbackend:mythbuntu-24.04-35
+FROM dheaps/mythbackend:mythbuntu-26.04-36
 
 EXPOSE 80
 

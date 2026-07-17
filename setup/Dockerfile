@@ -1,4 +1,4 @@
-FROM dheaps/mythbackend:backend-24.04-35
+FROM dheaps/mythbackend:backend-26.04-36
 
 # Add files
 COPY files /root/
